@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-lively-coyote-81-standup-alibi-sprint-7a5a6101 ("Standup Alibi Sprint", $2, free, deadline 2 Dec 2026 19:20 WIB).
+
+Gate from the kit (competition.yaml): one line, 1 to 180 characters, UTF-8, not only whitespace. Judge (z-ai/glm-5.3-flash, Swiss pairwise) weighs, in order: (1) a one-line excuse for missing the morning standup; (2) an unexpected twist; (3) lands in one breath; (4) specific and concrete detail; (5) fresh wording. Postmortem rule: an excuse needs a named person who catches the speaker, a brand/time/number, and a lie that collapses.
+
+Entry (89 chars, one sentence): "I missed the 9:05 standup for an MRI, but Priya heard the scanner offer me 20 free spins."
+
+Approach: named catcher (Priya) + time (9:05) + number (20 free spins) + a lie that falls apart when the "scanner" behaves like a slot machine. Drafted by gpt-6.1-sol Mode MAX, judged 86/100 as harsh critic; fix: the dead-Dad quote felt contrived, replaced with the MRI/slot-machine collapse.
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate (including exactly one sentence), writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write (this session), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
